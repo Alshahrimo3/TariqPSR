@@ -1,0 +1,7 @@
+# Ligand repair (tariqpsr.py) — all that is needed for the main method.
+rdkit>=2023.03.1
+numpy>=1.24
+scipy>=1.10
+
+# Protein–protein clash relief in tariqpsr_core.py is optional and needs, via conda:
+#   conda install -c conda-forge openmm pdbfixer

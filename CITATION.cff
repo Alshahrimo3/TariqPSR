@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: "TariqPSR: Pocket-Guided Repair of Ligand Stereochemistry and Steric Clashes in AlphaFold 3 Predictions"
+abstract: >-
+  A post-prediction repair method that corrects ligand stereochemistry and
+  relieves protein-ligand steric clashes in finished co-folding coordinates,
+  using only the input SMILES string, with no model weights, retraining or a
+  second inference pass.
+type: software
+authors:
+  - family-names: Alshehri
+    given-names: Mohammed M.
+license: MIT
+repository-code: "https://github.com/Alshahrimo3/TariqPSR"
+keywords:
+  - AlphaFold 3
+  - co-folding
+  - stereochemistry
+  - chirality
+  - protein-ligand complex
+  - structure-based drug design
